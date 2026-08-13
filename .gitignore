@@ -1,0 +1,34 @@
+# Simulation artifacts
+sim/
+*.vvp
+*.vcd
+*.fst
+*.log
+
+# Generated test vectors (regenerate with model/gen_vectors.py)
+tb/vectors.hex
+
+# Synthesis / PD output
+runs/
+syn/out/
+*.gds
+*.def
+*.lef.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vivado
+*.jou
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+
+# OS
+.DS_Store
